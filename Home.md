@@ -13,19 +13,19 @@ Welcome to the venkatasaikirankumarpothuri.github.io wiki!
         <i><b>Price</b>=65/kg</i><br>
         <br><label>Quantity that you required</label>
         <input type="text" name="quantity"><br>
-        <img src="/Images/wheatflour.jpg" alt="Pillsbury" width="250" height="150"><br>
+        <img src="/Images/wheatflour.jpg" alt="Pillsbury wheat flour" width="250" height="150"><br>
         <i><b>Price</b>=60/kg</i><br>
         <br><label>Quantity that you required</label>
         <input type="text" name="quantity2"><br>
-        <img src="/Images/wheatflour2.jpg" alt="AASHIRWAD" width="250" height="150"><br>
+        <img src="/Images/wheatflour2.jpg" alt="AASHIRWAD wheat flour" width="250" height="150"><br>
         <i><b>Price</b>=60/kg</i><br>
         <br><label>Quantity that you required</label>
         <input type="text" name="quantity3"><br>
-        <img src="/Images/toordal.jpg" alt="Toordal" width="250" height="150"><br>
+        <img src="/Images/toordal.jpg" alt="Toordal(Kandipappu)" width="250" height="150"><br>
         <i><b>Price</b>=170/kg</i><br>
         <br><label>Quantity that you required</label>
         <input type="text" name="quantity4"><br>
-        <img src="/Images/vr.jpg" alt="Rice semolia" width="250" height="150"><br>
+        <img src="/Images/vr.jpg" alt="Rice semolia(Idly Ravva)" width="250" height="150"><br>
         <i><b>Price</b>=50/kg</i><br>
         <br><label>Quantity that you required</label>
         <input type="text" name="quantity5"><br>
